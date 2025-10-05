@@ -1,0 +1,22 @@
+{
+  "bookmarks": true,
+  "canvas": true,
+  "command-palette": true,
+  "daily-notes": false,
+  "file-explorer": true,
+  "global-search": true,
+  "graph": true,
+  "link-embed": true,
+  "note-composer": true,
+  "outgoing-link": true,
+  "page-preview": true,
+  "quick-switcher": true,
+  "slash-command": true,
+  "slides": true,
+  "starred": true,
+  "switcher": true,
+  "tag-pane": true,
+  "templates": true,
+  "word-count": true,
+  "zk-prefixer": false
+}
